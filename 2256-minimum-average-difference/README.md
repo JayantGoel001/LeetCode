@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/minimum-average-difference/">2256. Minimum Average Difference</a></h2><h3>Medium</h3><hr><div><p>You are given a <strong>0-indexed</strong> integer array <code>nums</code> of length <code>n</code>.</p>
+<h2><a href="https://leetcode.com/problems/minimum-average-difference">2342. Minimum Average Difference</a></h2><h3>Medium</h3><hr><p>You are given a <strong>0-indexed</strong> integer array <code>nums</code> of length <code>n</code>.</p>
 
 <p>The <strong>average difference</strong> of the index <code>i</code> is the <strong>absolute</strong> <strong>difference</strong> between the average of the <strong>first</strong> <code>i + 1</code> elements of <code>nums</code> and the average of the <strong>last</strong> <code>n - i - 1</code> elements. Both averages should be <strong>rounded down</strong> to the nearest integer.</p>
 
@@ -13,9 +13,10 @@
 </ul>
 
 <p>&nbsp;</p>
-<p><strong>Example 1:</strong></p>
+<p><strong class="example">Example 1:</strong></p>
 
-<pre><strong>Input:</strong> nums = [2,5,3,9,5,3]
+<pre>
+<strong>Input:</strong> nums = [2,5,3,9,5,3]
 <strong>Output:</strong> 3
 <strong>Explanation:</strong>
 - The average difference of index 0 is: |2 / 1 - (5 + 3 + 9 + 5 + 3) / 5| = |2 / 1 - 25 / 5| = |2 - 5| = 3.
@@ -27,9 +28,10 @@
 The average difference of index 3 is the minimum average difference so return 3.
 </pre>
 
-<p><strong>Example 2:</strong></p>
+<p><strong class="example">Example 2:</strong></p>
 
-<pre><strong>Input:</strong> nums = [0]
+<pre>
+<strong>Input:</strong> nums = [0]
 <strong>Output:</strong> 0
 <strong>Explanation:</strong>
 The only index is 0 so return 0.
@@ -43,4 +45,3 @@ The average difference of index 0 is: |0 / 1 - 0| = |0 - 0| = 0.
 	<li><code>1 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>
 	<li><code>0 &lt;= nums[i] &lt;= 10<sup>5</sup></code></li>
 </ul>
-</div>
