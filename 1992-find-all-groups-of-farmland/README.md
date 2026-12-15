@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/find-all-groups-of-farmland/">1992. Find All Groups of Farmland</a></h2><h3>Medium</h3><hr><div><p>You are given a <strong>0-indexed</strong> <code>m x n</code> binary matrix <code>land</code> where a <code>0</code> represents a hectare of forested land and a <code>1</code> represents a hectare of farmland.</p>
+<h2><a href="https://leetcode.com/problems/find-all-groups-of-farmland">2103. Find All Groups of Farmland</a></h2><h3>Medium</h3><hr><p>You are given a <strong>0-indexed</strong> <code>m x n</code> binary matrix <code>land</code> where a <code>0</code> represents a hectare of forested land and a <code>1</code> represents a hectare of farmland.</p>
 
 <p>To keep the land organized, there are designated rectangular areas of hectares that consist <strong>entirely</strong> of farmland. These rectangular areas are called <strong>groups</strong>. No two groups are adjacent, meaning farmland in one group is <strong>not</strong> four-directionally adjacent to another farmland in a different group.</p>
 
@@ -8,8 +8,9 @@
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/27/screenshot-2021-07-27-at-12-23-15-copy-of-diagram-drawio-diagrams-net.png" style="width: 300px; height: 300px;">
-<pre><strong>Input:</strong> land = [[1,0,0],[0,1,1],[0,1,1]]
+<img alt="" src="https://assets.leetcode.com/uploads/2021/07/27/screenshot-2021-07-27-at-12-23-15-copy-of-diagram-drawio-diagrams-net.png" style="width: 300px; height: 300px;" />
+<pre>
+<strong>Input:</strong> land = [[1,0,0],[0,1,1],[0,1,1]]
 <strong>Output:</strong> [[0,0,0,0],[1,1,2,2]]
 <strong>Explanation:</strong>
 The first group has a top left corner at land[0][0] and a bottom right corner at land[0][0].
@@ -17,16 +18,18 @@ The second group has a top left corner at land[1][1] and a bottom right corner a
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/27/screenshot-2021-07-27-at-12-30-26-copy-of-diagram-drawio-diagrams-net.png" style="width: 200px; height: 200px;">
-<pre><strong>Input:</strong> land = [[1,1],[1,1]]
+<img alt="" src="https://assets.leetcode.com/uploads/2021/07/27/screenshot-2021-07-27-at-12-30-26-copy-of-diagram-drawio-diagrams-net.png" style="width: 200px; height: 200px;" />
+<pre>
+<strong>Input:</strong> land = [[1,1],[1,1]]
 <strong>Output:</strong> [[0,0,1,1]]
 <strong>Explanation:</strong>
 The first group has a top left corner at land[0][0] and a bottom right corner at land[1][1].
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2021/07/27/screenshot-2021-07-27-at-12-32-24-copy-of-diagram-drawio-diagrams-net.png" style="width: 100px; height: 100px;">
-<pre><strong>Input:</strong> land = [[0]]
+<img alt="" src="https://assets.leetcode.com/uploads/2021/07/27/screenshot-2021-07-27-at-12-32-24-copy-of-diagram-drawio-diagrams-net.png" style="width: 100px; height: 100px;" />
+<pre>
+<strong>Input:</strong> land = [[0]]
 <strong>Output:</strong> []
 <strong>Explanation:</strong>
 There are no groups of farmland.
@@ -39,7 +42,6 @@ There are no groups of farmland.
 	<li><code>m == land.length</code></li>
 	<li><code>n == land[i].length</code></li>
 	<li><code>1 &lt;= m, n &lt;= 300</code></li>
-	<li><code>land</code> consists of only <code>0</code>'s and <code>1</code>'s.</li>
+	<li><code>land</code> consists of only <code>0</code>&#39;s and <code>1</code>&#39;s.</li>
 	<li>Groups of farmland are <strong>rectangular</strong> in shape.</li>
 </ul>
-</div>
