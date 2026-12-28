@@ -12,6 +12,7 @@
 | [0030-substring-with-concatenation-of-all-words](https://github.com/JayantGoel001/LeetCode/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/JayantGoel001/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/JayantGoel001/LeetCode/tree/master/0038-count-and-say) |
+| [0049-group-anagrams](https://github.com/JayantGoel001/LeetCode/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/JayantGoel001/LeetCode/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/JayantGoel001/LeetCode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/JayantGoel001/LeetCode/tree/master/0115-distinct-subsequences) |
@@ -177,6 +178,7 @@
 | [0030-substring-with-concatenation-of-all-words](https://github.com/JayantGoel001/LeetCode/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/JayantGoel001/LeetCode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/JayantGoel001/LeetCode/tree/master/0037-sudoku-solver) |
+| [0049-group-anagrams](https://github.com/JayantGoel001/LeetCode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/JayantGoel001/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0146-lru-cache](https://github.com/JayantGoel001/LeetCode/tree/master/0146-lru-cache) |
 | [0208-implement-trie-prefix-tree](https://github.com/JayantGoel001/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
@@ -318,6 +320,7 @@
 | [0036-valid-sudoku](https://github.com/JayantGoel001/LeetCode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/JayantGoel001/LeetCode/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/JayantGoel001/LeetCode/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/JayantGoel001/LeetCode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/JayantGoel001/LeetCode/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/JayantGoel001/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/JayantGoel001/LeetCode/tree/master/0075-sort-colors) |
@@ -912,6 +915,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/JayantGoel001/LeetCode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/JayantGoel001/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/JayantGoel001/LeetCode/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/JayantGoel001/LeetCode/tree/master/0148-sort-list) |
